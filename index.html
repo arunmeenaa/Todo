@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<script defer src="./main.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class=" bg-gray-300 min-h-screen flex items-center justify-center ">
+  <div class="bg-white  w-80 rounded-2xl shadow-lg p-6">
+    <h2 class="text-center text-2xl font-semibold text-gray-800 mb-4">My To-Do List</h2>
+
+    <!-- Input Section -->
+    <form id="form" class="flex gap-2 mb-4">
+      <input id="input"
+        type="text" 
+        required
+        placeholder="Add a new task..." 
+        class="flex-1 px-3 py-2 border-2 border-gray-300 rounded-xl focus:outline-none focus:border-indigo-500"
+      />
+      
+      <button  id="add-button"class="px-4 py-2 bg-indigo-600 text-white rounded-xl hover:bg-indigo-700 transition">
+        Add
+      </button>
+    </form>
+
+    <!-- Task List -->
+    <ul id="ul" class="space-y-2 max-h-64 overflow-y-auto">
+      
+    </ul>
+  </div>
+</body>
+</html>
+
+</body>
+</html>
